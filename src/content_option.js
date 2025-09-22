@@ -1,4 +1,4 @@
-import img from './images/WhatsApp Image 2025-08-10 .jpeg';
+import img from './pages/images/photo.jpeg';
 const logotext = "Arul";
 const meta = {
     title: "Arulsankaran",
